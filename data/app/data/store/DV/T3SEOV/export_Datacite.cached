@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns="http://datacite.org/schema/kernel-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4.5/metadata.xsd">
+  <identifier identifierType="URL">http://localhost:8080/citation?persistentId=perma:DV/T3SEOV</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Admin, Dataverse</creatorName>
+      <givenName>Dataverse</givenName>
+      <familyName>Admin</familyName>
+      <affiliation>Dataverse.org</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title>Nova kniha</title>
+  </titles>
+  <publisher>Root</publisher>
+  <publicationYear>2025</publicationYear>
+  <subjects>
+    <subject>Agricultural Sciences</subject>
+    <subject subjectScheme="ads">asd</subject>
+  </subjects>
+  <contributors>
+    <contributor contributorType="Producer">
+      <contributorName nameType="Personal">asd</contributorName>
+      <affiliation>asd</affiliation>
+    </contributor>
+    <contributor contributorType="ContactPerson">
+      <contributorName nameType="Personal">Admin, Dataverse</contributorName>
+      <givenName>Dataverse</givenName>
+      <familyName>Admin</familyName>
+      <affiliation>Dataverse.org</affiliation>
+    </contributor>
+  </contributors>
+  <dates>
+    <date dateType="Submitted">2025-12-29</date>
+    <date dateType="Available">2025-12-29</date>
+  </dates>
+  <resourceType resourceTypeGeneral="Dataset"/>
+  <relatedIdentifiers>
+    <relatedIdentifier relationType="Cites" relatedIdentifierType="ARK">asd</relatedIdentifier>
+  </relatedIdentifiers>
+  <version>1.0</version>
+  <rightsList>
+    <rights rightsURI="info:eu-repo/semantics/openAccess"/>
+    <rights rightsURI="http://creativecommons.org/publicdomain/zero/1.0" rightsIdentifier="CC0-1.0" rightsIdentifierScheme="SPDX" schemeURI="https://spdx.org/licenses/" xml:lang="en">Creative Commons CC0 1.0 Universal Public Domain Dedication.</rights>
+  </rightsList>
+  <descriptions>
+    <description descriptionType="Abstract">asdasda</description>
+    <description descriptionType="Other">asd</description>
+  </descriptions>
+</resource>

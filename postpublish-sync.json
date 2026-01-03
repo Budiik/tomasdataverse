@@ -1,0 +1,17 @@
+{
+  "type": "Workflow",
+  "name": "postpublish-sync",
+  "steps": [
+    {
+      "provider": ":internal",
+      "stepType": "http/sr",
+      "parameters": {
+        "url": "http://host.docker.internal:8000/dataverse-sync",
+        "method": "POST",
+        "contentType": "application/json",
+        "body": "{\"dataset_id\":\"${dataset.id}\",\"global_id\":\"${dataset.globalId}\",\"title\":\"${dataset.displayName}\"}",
+        "expectedResponse": "OK.*"
+      }
+    }
+  ]
+}
